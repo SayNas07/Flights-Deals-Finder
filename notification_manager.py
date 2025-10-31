@@ -5,9 +5,9 @@ from email.mime.text import MIMEText
 class NotificationManager:
     #This class is responsible for sending notifications with the deal flight details.
     def __init__(self):
-        self.my_email = "pyhtonsyuff@gmail.com"
+        self.my_email = # Your Email to send to the recipient
         self.password = os.getenv("PASS")
-        self.to_email = "nassayed13@gmail.com"
+        self.to_email = # Recipient email
         self.mssg = ""
 
     def message(self,destination,date_depart,date_return,
